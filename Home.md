@@ -2,7 +2,7 @@
 
 Wiki онлайн сервиса по поиску потерявшихся животных.
 
-![logo](/imgs/logo1.jpg)
+![logo](/ALVirtualTech/OnlinePetSearchService/wiki/imgs/logo1.jpg)
 
 ## Структура системы:
 
