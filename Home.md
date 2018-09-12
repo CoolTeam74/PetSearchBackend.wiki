@@ -16,6 +16,6 @@
 
 ## Инструкции:
 
-[Работа с GIT](/GIT)
+[Работа с GIT](/ALVirtualTech/OnlinePetSearchService/wiki/GIT)
 
 [Настройки окружения для локального запуска проекта](http://)
