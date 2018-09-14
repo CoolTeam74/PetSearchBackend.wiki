@@ -18,6 +18,10 @@ Wiki онлайн сервиса по поиску потерявшихся жи
 
 [ML](http://)
 
+[Auth MicroService API](http://)
+
+[Pet Recognition MicroService API](http://)
+
 ## Инструкции:
 
 [Работа с GIT](/ALVirtualTech/OnlinePetSearchService/wiki/GIT)
