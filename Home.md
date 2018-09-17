@@ -26,4 +26,4 @@ Wiki онлайн сервиса по поиску потерявшихся жи
 
 [Работа с GIT](/ALVirtualTech/OnlinePetSearchService/wiki/GIT)
 
-[Настройки окружения для локального запуска проекта](http://)
+[Настройки окружения для локального запуска проекта](/ALVirtualTech/OnlinePetSearchService/wiki/Настройка-окружения-для-локального-запуска)
